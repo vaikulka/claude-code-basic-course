@@ -1,11 +1,7 @@
-# Claude Code Crash Course 🚀
-![Claude Code Banner](/static/banner.png)
+# Claude Code Basic Course 
 
-[![Twitter Follow](https://img.shields.io/twitter/follow/EdenMarco177?style=social)](https://twitter.com/EdenMarco177)
-[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-[![Udemy Course](https://img.shields.io/badge/Claude%20Code%20Udemy%20Course-Coupon%20%2412.99-brightgreen)](https://www.udemy.com/course/claudecode/?couponCode=NOV-2026)
 
-Welcome to the Claude Code Crash Course! This repository is designed to teach you the fundamentals and advanced concepts of Claude Code, Anthropic's official CLI for AI-powered software development, in a hands-on way.
+Welcome to the Claude Code Basic Course! This repository is designed to teach you the fundamentals and advanced concepts of Claude Code, Anthropic's official CLI for AI-powered software development, in a hands-on way.
 
 ## What is Claude Code? 💡
 
@@ -48,8 +44,8 @@ Before you start, make sure you have the following installed:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/emarco177/claude-code-crash-course.git
-    cd claude-code-crash-course
+    git clone https://github.com/vaikulka/claude-code-basic-course.git
+    cd claude-code-basic-course
     ```
 2.  **Choose a topic and check out the branch:**
     ```bash
